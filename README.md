@@ -4,6 +4,8 @@ An interactive stock forecasting application built with Python, PyTorch, and Str
 
 **Live Demo:** https://stockpredictorproject-cbp2mt2sv92wt7anm7kjqb.streamlit.app
 
+<img width="1800" height="883" alt="Screenshot 2026-10-23 142311" src="https://github.com/user-attachments/assets/683fb669-25d9-4ed6-9f9a-65ff493be8d0" />
+
 ## 1. Project Objective
 
 - Retrieve and preprocess historical stock market data.
