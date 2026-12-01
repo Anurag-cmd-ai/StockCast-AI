@@ -2,7 +2,9 @@
 
 An interactive stock forecasting application built with Python, PyTorch, and Streamlit. It uses an LSTM neural network to generate 30-day stock price forecasts from historical data retrieved through Yahoo Finance.
 
-**Live Demo:** https://stockpredictorproject-cbp2mt2sv92wt7anm7kjqb.streamlit.app
+## Live Link -
+Hosted on Streamlit Community Cloud.
+https://stockpredictorproject-cbp2mt2sv92wt7anm7kjqb.streamlit.app
 
 <img width="1800" height="883" alt="Screenshot 2026-10-23 142311" src="https://github.com/user-attachments/assets/683fb669-25d9-4ed6-9f9a-65ff493be8d0" />
 
